@@ -1,0 +1,178 @@
+body {
+  margin: 0;
+  font-family: serif;
+  overflow: hidden;
+}
+
+/* 📱 Smooth scroll */
+.wrapper {
+  height: 100vh;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+}
+
+/* sahifalar */
+.page {
+  height: 100vh;
+  scroll-snap-align: start;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.center {
+  z-index: 2;
+  color: white;
+}
+
+/* 1 sahifa */
+.dark {
+  background: #111;
+}
+
+.line {
+  width: 2px;
+  height: 100px;
+  background: white;
+  margin: auto;
+}
+
+.heart {
+  margin: 10px;
+  font-size: 25px;
+}
+
+/* qulf */
+.lock {
+  margin: 20px auto;
+  width: 80px;
+  height: 80px;
+  border: 2px solid white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+}
+
+/* 2 sahifa */
+.image {
+  background: url('https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2') center/cover;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+/* 3 sahifa */
+
+.page.light {
+  color: #333;
+  padding: 50px 20px;
+  text-align: center;
+  font-family: 'Segoe UI','Arial' sans-serif;
+}
+
+h2.fade, h1.fade.big, p.fade, .calendar-container.fade {
+  animation: fadeIn 2s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+.calendar-container {
+  margin-top: 30px;
+  display: inline-block;
+}
+
+.calendar {
+  border-collapse: collapse;
+  margin: 0 auto;
+}
+
+.calendar th {
+  padding: 10px 15px;
+  text-align: center;
+}
+
+.calendar td {
+  padding: 10px 15px;
+  text-align: center;
+  width: 40px;
+  height: 40px;
+}
+
+.calendar .heart {
+  color: pink;
+  font-weight: bold;
+  border-radius: 50%;
+  position: relative;
+}
+
+.calendar .heart::after {
+  content: "❤";
+  position: absolute;
+  top: 30%;
+  left: 30%;
+  transform: translate(-50%, -50%);
+  font-size: 16px;
+}
+
+
+.dark {
+  background: url('https://cdn.wallpapersafari.com/38/96/iwZ0yG.jpg') center/cover;
+}
+
+.dark::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+}
+
+/*.image {
+  background: url('https://images.unsplash.com/photo-1522673607200-164d1b6ce486') center/cover;
+}
+
+.image::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+}*/
+
+.light {
+  background: url('https://www.brides.com/thmb/hfDh7xrf4WXxUBy-4hCtVpir_t0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Wedding-Anxiety-Getty-Images-Main-4fc60ea752c24e1698b0def6f3218525.jpg') center/cover;
+  color: white;
+}
+
+.light::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(255,255,255,0.3);
+}
+
+.map {
+  background: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee') center/cover;
+  color: white;
+}
+
+.map::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+}
